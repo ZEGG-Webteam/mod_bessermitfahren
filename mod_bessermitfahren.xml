@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="module" client="site" method="upgrade">
+	<name>bessermitfahren</name>
+	<author>Florian Hallay</author>
+	<authorUrl>https://github.com/flohall</authorUrl>
+	<creationDate>March 2026</creationDate>
+	<copyright>Copyright (C) 2022 Open Source Matters. All rights reserved.</copyright>
+	<license>GNU General Public License version 2 or later; see LICENSE.txt</license>
+	<version>1.0.0</version>
+	<description>bessermitfahren module for Joomla 6</description>
+	<namespace path="src">Joomla\Module\Bessermitfahren</namespace>
+	<files>
+		<folder>services</folder>
+		<folder>src</folder>
+		<folder>tmpl</folder>
+	</files>
+	<config>
+	</config>
+</extension>
